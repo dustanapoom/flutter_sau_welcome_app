@@ -1,5 +1,6 @@
 // ignore_for_file: sort_child_properties_last
 
+import 'package:flutter_sau_welcome_app/views/login_ui.dart';
 import 'package:material_ui/material_ui.dart';
 // TODO: เปลี่ยนชื่อไฟล์/คลาสหน้า Login ให้ตรงกับโปรเจกต์ของคุณ เช่น:
 // import 'login_ui.dart';
@@ -58,10 +59,10 @@ class PasswordChangeUi extends StatelessWidget {
             ElevatedButton(
               onPressed: () {
                 // TODO: เปลี่ยน LoginUi() เป็นชื่อ Widget หน้า Login ของคุณ
-                // Navigator.pushReplacement(
-                //   context,
-                //   MaterialPageRoute(builder: (context) => const LoginUi()),
-                // );
+                Navigator.pushReplacement(
+                  context,
+                  MaterialPageRoute(builder: (context) => const LoginUi()),
+                );
               },
               child: Text(
                 'Back to Login',
