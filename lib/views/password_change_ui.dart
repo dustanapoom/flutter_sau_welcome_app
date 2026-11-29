@@ -1,91 +1,168 @@
 // ignore_for_file: sort_child_properties_last
-
+ 
 import 'package:flutter_sau_welcome_app/views/login_ui.dart';
+
 import 'package:material_ui/material_ui.dart';
-// TODO: เปลี่ยนชื่อไฟล์/คลาสหน้า Login ให้ตรงกับโปรเจกต์ของคุณ เช่น:
-// import 'login_ui.dart';
-
+ 
 class PasswordChangeUi extends StatelessWidget {
-  const PasswordChangeUi({super.key});
 
+  const PasswordChangeUi({super.key});
+ 
   @override
+
   Widget build(BuildContext context) {
-    final screenWidth = MediaQuery.of(context).size.width;
-    final screenHeight = MediaQuery.of(context).size.height;
 
     return Scaffold(
+
       backgroundColor: Colors.white,
+
       body: Center(
+
         child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
+
           children: [
-            // TODO: เปลี่ยนชื่อไฟล์รูปไอคอนติ๊กถูกสีเขียวให้ตรงกับในโฟลเดอร์ assets/images/
+
+            SizedBox(
+
+              height: MediaQuery.of(context).size.height * 0.27,
+
+            ),
+
             Image.asset(
+
               'assets/images/img_correct.png',
-              width: screenWidth * 0.28,
-              height: screenWidth * 0.28,
-              fit: BoxFit.contain,
+
+              width: MediaQuery.of(context).size.width * 0.3,
+
+              height: MediaQuery.of(context).size.width * 0.3,
+
+              fit: BoxFit.cover,
+
             ),
+
             SizedBox(
-              height: screenHeight * 0.03,
+
+              height: MediaQuery.of(context).size.height * 0.05,
+
             ),
+
             Text(
+
               'Password Changed!',
-              textAlign: TextAlign.center,
+
               style: TextStyle(
-                fontSize: screenWidth * 0.06,
-                fontWeight: FontWeight.bold,
+
                 color: Colors.black,
+
+                fontSize: MediaQuery.of(context).size.width * 0.07,
+
+                fontWeight: FontWeight.bold,
+
               ),
+
             ),
+
             SizedBox(
-              height: screenHeight * 0.015,
+
+              height: MediaQuery.of(context).size.height * 0.02,
+
             ),
-            Padding(
-              padding: EdgeInsets.symmetric(horizontal: screenWidth * 0.12),
-              child: Text(
-                'Your password has been changed successfully.',
-                textAlign: TextAlign.center,
-                style: TextStyle(
-                  fontSize: screenWidth * 0.038,
-                  color: Colors.grey[600],
-                  height: 1.4,
-                ),
+
+            Text(
+
+              'Your password has been changed',
+
+              style: TextStyle(
+
+                color: Colors.grey,
+
+                fontSize: MediaQuery.of(context).size.width * 0.04,
+
               ),
+
             ),
+
+            Text(
+
+              'successfully.',
+
+              style: TextStyle(
+
+                color: Colors.grey,
+
+                fontSize: MediaQuery.of(context).size.width * 0.04,
+
+              ),
+
+            ),
+
             SizedBox(
-              height: screenHeight * 0.05,
+
+              height: MediaQuery.of(context).size.height * 0.05,
+
             ),
+
             ElevatedButton(
-              onPressed: () {
-                // TODO: เปลี่ยน LoginUi() เป็นชื่อ Widget หน้า Login ของคุณ
-                Navigator.pushReplacement(
-                  context,
-                  MaterialPageRoute(builder: (context) => const LoginUi()),
-                );
-              },
-              child: Text(
-                'Back to Login',
-                style: TextStyle(
-                  color: Colors.white,
-                  fontSize: screenWidth * 0.04,
-                  fontWeight: FontWeight.w600,
+
+                onPressed: () {
+
+                  Navigator.pushAndRemoveUntil(
+
+                    context,
+
+                    MaterialPageRoute(
+
+                      builder: (context) => const LoginUi(),
+
+                    ),
+
+                    (route) => false,
+
+                  );
+
+                },
+
+                child: Text(
+
+                  'Back to Login',
+
+                  style: TextStyle(
+
+                    color: Colors.white,
+
+                  ),
+
                 ),
-              ),
-              style: ElevatedButton.styleFrom(
-                backgroundColor: const Color(0xFF1E2229),
-                fixedSize: Size(
-                  screenWidth * 0.80,
-                  55.0,
-                ),
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(10.0),
-                ),
-              ),
-            ),
+
+                style: ElevatedButton.styleFrom(
+
+                  backgroundColor: Colors.black,
+
+                  fixedSize: Size(
+
+                    MediaQuery.of(context).size.width * 0.80,
+
+                    55.0,
+
+                  ),
+
+                  shape: RoundedRectangleBorder(
+
+                    borderRadius: BorderRadius.circular(10.0),
+
+                  ),
+
+                )),
+
           ],
+
         ),
+
       ),
+
     );
+
   }
+
 }
+ 
